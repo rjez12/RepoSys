@@ -1,0 +1,48 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #faf7f2;
+}
+
+.barra-lateral {
+    -fx-background-color: #4a2c2a;
+    -fx-min-width: 200;
+}
+.logo { -fx-text-fill: #f6d7b0; -fx-font-size: 22px; -fx-font-weight: bold; }
+.sub-logo { -fx-text-fill: #d8bfa8; -fx-padding: 0 0 8 0; }
+
+.boton-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f3e6da;
+    -fx-alignment: center-left;
+    -fx-padding: 9 12;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.boton-menu:hover { -fx-background-color: #6b403c; }
+.boton-menu.activo { -fx-background-color: #c97b63; -fx-text-fill: white; }
+
+.titulo { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #4a2c2a; }
+.subtitulo { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #4a2c2a; }
+.nota { -fx-text-fill: #7a6a5f; }
+
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 14 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+.tarjeta-etiqueta { -fx-text-fill: #7a6a5f; }
+.tarjeta-valor { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #4a2c2a; }
+
+.panel-formulario {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 16;
+}
+
+.boton-primario { -fx-background-color: #c97b63; -fx-text-fill: white; }
+.boton-peligro { -fx-background-color: #b23b3b; -fx-text-fill: white; }
+
+.table-row-cell.fila-alerta { -fx-background-color: #fde2e2; }
+.table-row-cell.fila-alerta:selected { -fx-background-color: #e8a0a0; }

@@ -1,0 +1,23 @@
+module com.desarrollo.reposys {
+    requires javafx.controls;
+    requires javafx.fxml;
+
+    requires java.sql;
+    requires java.naming;
+    requires java.net.http;
+    requires jakarta.persistence;
+    requires org.hibernate.orm.core;
+    requires org.postgresql.jdbc;
+    requires com.fasterxml.jackson.databind;
+
+    // Hibernate necesita reflexión sobre las entidades
+    opens com.desarrollo.reposys.model to org.hibernate.orm.core, javafx.base;
+    // FXML necesita reflexión sobre los controladores
+    opens com.desarrollo.reposys.controller to javafx.fxml;
+    opens com.desarrollo.reposys to javafx.fxml;
+
+    exports com.desarrollo.reposys;
+    exports com.desarrollo.reposys.controller;
+    exports com.desarrollo.reposys.model;
+    exports com.desarrollo.reposys.service;
+}

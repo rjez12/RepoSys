@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="16" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.desarrollo.reposys.controller.InicioController">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+
+    <Label text="Inicio" styleClass="titulo"/>
+
+    <HBox spacing="14">
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Pedidos activos" styleClass="tarjeta-etiqueta"/>
+            <Label fx:id="lblPendientes" text="0" styleClass="tarjeta-valor"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Entregas hoy" styleClass="tarjeta-etiqueta"/>
+            <Label fx:id="lblHoy" text="0" styleClass="tarjeta-valor"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Saldo por cobrar" styleClass="tarjeta-etiqueta"/>
+            <Label fx:id="lblPorCobrar" text="C$ 0.00" styleClass="tarjeta-valor"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Ingredientes bajo mínimo" styleClass="tarjeta-etiqueta"/>
+            <Label fx:id="lblBajoMinimo" text="0" styleClass="tarjeta-valor"/>
+        </VBox>
+    </HBox>
+
+    <Label fx:id="lblTipoCambio" styleClass="nota"/>
+
+    <Label text="Próximas entregas" styleClass="subtitulo"/>
+    <TableView fx:id="tablaProximos" VBox.vgrow="ALWAYS">
+        <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+        <columns>
+            <TableColumn fx:id="colId" text="Pedido"/>
+            <TableColumn fx:id="colCliente" text="Cliente"/>
+            <TableColumn fx:id="colEntrega" text="Entrega"/>
+            <TableColumn fx:id="colEstado" text="Estado"/>
+            <TableColumn fx:id="colSaldo" text="Saldo"/>
+        </columns>
+    </TableView>
+</VBox>
